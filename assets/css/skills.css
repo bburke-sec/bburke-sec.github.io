@@ -1,0 +1,22 @@
+/* ============================================================
+   SKILLS & TOOLS SECTION
+============================================================ */
+.skills-tools { background: var(--bg-primary); }
+.skills-categories { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+.skill-category {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    transition: var(--transition);
+}
+.skill-category:hover { border-color: var(--cyan); box-shadow: var(--glow-cyan); }
+.skill-cat-title {
+    font-size: 0.8rem;
+    color: var(--cyan);
+    margin-bottom: 1rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+.skill-cat-title .comment-hash { color: var(--text-comment); }
+.skill-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }

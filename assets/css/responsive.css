@@ -1,0 +1,24 @@
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+@media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+    .nav-links { display: none; flex-direction: column; position: absolute; top: var(--nav-height); left: 0; width: 100%; background: var(--bg-primary); padding: 1rem 2rem; border-bottom: 1px solid var(--border); gap: 1rem; }
+    .nav-links.open { display: flex; }
+    .mobile-menu-btn { display: block; }
+    .hero-content { flex-direction: column-reverse; text-align: center; gap: 2rem; }
+    .hero-image { flex: 0 0 200px; width: 200px; height: 200px; }
+    .hero-buttons { justify-content: center; }
+    .projects-grid, .labs-grid { grid-template-columns: 1fr; }
+    .section-title::after { max-width: 80px; }
+    .contact-info { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+    .hero-buttons { flex-direction: column; align-items: center; }
+    .btn { width: 100%; text-align: center; }
+    .resume-tabs { flex-direction: column; border: none; gap: 1px; }
+    .resume-tab { border-right: none; border-bottom: 1px solid var(--border); }
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
+}

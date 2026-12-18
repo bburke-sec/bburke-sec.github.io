@@ -1,0 +1,33 @@
+/* ============================================================
+   NAVIGATION
+============================================================ */
+nav {
+    position: fixed;
+    top: 0; width: 100%;
+    height: var(--nav-height);
+    background: rgba(10,10,10,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+}
+.nav-container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.logo {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--green);
+    text-shadow: var(--glow-green);
+    letter-spacing: 0.05em;
+}
+.logo span { color: var(--text-muted); }
+.nav-links { display: flex; gap: 2rem; }
+.nav-link {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    transition: var(--transition);
+    letter-spacing: 0.05em;
+}
+.nav-link:hover, .nav-link.active { color: var(--green); text-shadow: var(--glow-green); }
+.nav-link .num { color: var(--green); margin-right: 4px; opacity: 0.6; }
+.mobile-menu-btn { display: none; background: none; border: none; color: var(--green); font-size: 1.3rem; cursor: pointer; }

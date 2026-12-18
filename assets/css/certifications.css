@@ -1,0 +1,22 @@
+/* ============================================================
+   CERTIFICATIONS SECTION
+============================================================ */
+.certifications { background: var(--bg-secondary); }
+.certs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+.cert-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: var(--transition);
+}
+.cert-card:hover { border-color: var(--green); box-shadow: var(--glow-green); transform: translateX(4px); }
+.cert-icon { font-size: 1.6rem; color: var(--green); flex-shrink: 0; }
+.cert-info { flex: 1; }
+.cert-issuer { font-size: 0.7rem; color: var(--cyan); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.2rem; }
+.cert-name { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
+.cert-year { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem; }
+.cert-verified { color: var(--green); font-size: 0.85rem; text-shadow: var(--glow-green); }

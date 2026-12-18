@@ -1,0 +1,20 @@
+/* ============================================================
+   CONTACT SECTION
+============================================================ */
+.contact { background: var(--bg-secondary); }
+.contact-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.75rem; }
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.85rem 1rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    transition: var(--transition);
+    text-decoration: none;
+}
+.contact-item:hover { border-color: var(--green); box-shadow: var(--glow-green); transform: translateX(4px); }
+.contact-icon { color: var(--green); width: 18px; font-size: 0.9rem; }
+.contact-label { font-size: 0.7rem; color: var(--text-comment); text-transform: uppercase; letter-spacing: 0.08em; }
+.contact-value { font-size: 0.82rem; color: var(--text-primary); }

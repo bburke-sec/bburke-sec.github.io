@@ -1,0 +1,66 @@
+/* ============================================================
+   RESUME SECTION
+============================================================ */
+.resume { background: var(--bg-primary); }
+.resume-tabs { display: flex; gap: 0; margin-bottom: 2rem; border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; }
+.resume-tab {
+    flex: 1;
+    min-width: max-content;
+    padding: 0.65rem 1.25rem;
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: var(--transition);
+    border-right: 1px solid var(--border);
+    letter-spacing: 0.05em;
+}
+.resume-tab:last-child { border-right: none; }
+.resume-tab.active { background: #00ff8812; color: var(--green); text-shadow: var(--glow-green); }
+.resume-tab:hover:not(.active) { color: var(--text-primary); background: #ffffff05; }
+.resume-content { display: none; }
+.resume-content.active { display: block; animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:translateY(0)} }
+
+.timeline-item {
+    margin-bottom: 2rem;
+    padding-left: 2rem;
+    position: relative;
+}
+.timeline-item::before {
+    content: '>';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--green);
+    font-weight: 700;
+}
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    left: 7px; top: 1.4rem;
+    width: 1px;
+    height: calc(100% + 0.5rem);
+    background: linear-gradient(to bottom, var(--border-bright), transparent);
+}
+.timeline-item:last-child::after { display: none; }
+.timeline-date { font-size: 0.75rem; color: var(--cyan); margin-bottom: 0.3rem; }
+.timeline-title { font-size: 1rem; font-weight: 700; margin-bottom: 0.2rem; color: var(--text-primary); }
+.timeline-subtitle { font-size: 0.82rem; color: var(--green); margin-bottom: 0.6rem; }
+.timeline-description { font-size: 0.82rem; color: var(--text-muted); }
+
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.75rem; }
+.skill-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 1rem 0.75rem;
+    border-radius: var(--radius);
+    text-align: center;
+    transition: var(--transition);
+    cursor: default;
+}
+.skill-item:hover { border-color: var(--green); box-shadow: var(--glow-green); transform: translateY(-3px); }
+.skill-icon { font-size: 1.5rem; color: var(--green); margin-bottom: 0.4rem; }
+.skill-item p { font-size: 0.75rem; color: var(--text-muted); }

@@ -1,0 +1,47 @@
+/* ============================================================
+   LABS / CTF SECTION
+============================================================ */
+.labs { background: var(--bg-primary); }
+.ctf-platforms { display: flex; gap: 1rem; margin-bottom: 2rem; flex-wrap: wrap; }
+.platform-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    transition: var(--transition);
+    cursor: pointer;
+}
+.platform-badge:hover { border-color: var(--green); color: var(--green); text-shadow: var(--glow-green); }
+.platform-badge .icon { color: var(--green); }
+.labs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.25rem; }
+.lab-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    transition: var(--transition);
+}
+.lab-card:hover { border-color: var(--cyan); box-shadow: var(--glow-cyan); transform: translateY(-3px); }
+.lab-card-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.lab-title { font-size: 0.95rem; font-weight: 700; color: var(--text-primary); }
+.lab-difficulty {
+    font-size: 0.68rem;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+}
+.diff-easy   { background: #00ff8822; color: var(--green); border: 1px solid var(--green); }
+.diff-medium { background: #ffbd2e22; color: #ffbd2e; border: 1px solid #ffbd2e; }
+.lab-difficulty { white-space: nowrap; }
+.diff-course { background: #00e5ff22; color: var(--cyan); border: 1px solid var(--cyan); }
+.diff-hard   { background: #ff5f5722; color: #ff5f57; border: 1px solid #ff5f57; }
+.lab-platform { font-size: 0.72rem; color: var(--cyan); margin-bottom: 0.75rem; }
+.lab-section { margin-bottom: 0.75rem; }
+.lab-section-title { font-size: 0.72rem; color: var(--green); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.3rem; }
+.lab-section-content { font-size: 0.8rem; color: var(--text-muted); }
+.lab-tools { display: flex; flex-wrap: wrap; gap: 0.35rem; }

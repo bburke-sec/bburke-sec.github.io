@@ -1,0 +1,14 @@
+/* ============================================================
+   FOOTER
+============================================================ */
+footer {
+    background: var(--bg-primary);
+    border-top: 1px solid var(--border);
+    padding: 2rem 0;
+    text-align: center;
+}
+.footer-content { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.social-links { display: flex; gap: 1.5rem; }
+.social-link { font-size: 1.1rem; color: var(--text-muted); transition: var(--transition); }
+.social-link:hover { color: var(--green); text-shadow: var(--glow-green); transform: translateY(-2px); }
+.copyright { font-size: 0.75rem; color: var(--text-comment); }

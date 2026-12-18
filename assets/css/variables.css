@@ -1,0 +1,25 @@
+/* ============================================================
+   ROOT VARIABLES — TERMINAL HACKER THEME
+============================================================ */
+:root {
+    --bg-primary:    #0a0a0a;
+    --bg-secondary:  #0f0f0f;
+    --bg-card:       #111111;
+    --bg-card-hover: #161616;
+    --green:         #00ff88;
+    --cyan:          #00e5ff;
+    --green-dim:     #00cc6a;
+    --cyan-dim:      #00b8cc;
+    --text-primary:  #c8ffd4;
+    --text-secondary:#7aff9e;
+    --text-muted:    #4a8c5c;
+    --text-comment:  #3a5c47;
+    --border:        #1a3a28;
+    --border-bright: #00ff8833;
+    --glow-green:    0 0 8px #00ff8866, 0 0 20px #00ff8822;
+    --glow-cyan:     0 0 8px #00e5ff66, 0 0 20px #00e5ff22;
+    --font-mono:     'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+    --nav-height:    64px;
+    --transition:    all 0.2s ease;
+    --radius:        4px;
+}
